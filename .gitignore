@@ -1,0 +1,15 @@
+node_modules/
+dist/
+uploads/
+
+# Environment files
+.env
+.env.*
+
+# Databases
+*.sqlite
+*.sqlite-journal
+
+# Test/Scratch scripts
+test-socket.js
+check_inst.js
